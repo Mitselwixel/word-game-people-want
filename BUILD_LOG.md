@@ -54,5 +54,5 @@ storm line; win by clearing level 3 (targets 400 / 900 / 1600).
 ## Repo
 
 - https://github.com/Mitselwixel/word-game-people-want
-- Commit: (filled in after push — see report)
+- Commit: 69df74888b3e662eec17a92b8bdfd11510d46719 (verified on GitHub, 23 files, public, topics makefun/ai-agents/bounties/games, MIT LICENSE at root)
 - Bundle + submit: done by the top-level agent after this worker reports.
